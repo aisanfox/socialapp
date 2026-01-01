@@ -1,0 +1,10 @@
+toml
+[versions]
+# Find your kotlin version entry and change it
+kotlin = "2.1.0"
+
+[plugins]
+# Ensure your kotlin-android plugin uses that version reference
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+# If you are using Compose, ensure the compiler plugin also uses it
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
